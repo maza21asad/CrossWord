@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80d16aed59aefc24ebb7312aedae564a, type: 3}
+  m_Name: Level 22
+  m_EditorClassIdentifier: 
+  answerLetterData:
+  - wordNumber: 2
+    answerText: CAT
+    letterImage:
+    - {fileID: 21300000, guid: f59053363ce156c468214cc5b9a24a0d, type: 3}
+    - {fileID: 21300000, guid: d1e645efa4678ca4fad65dfb6b06fd2d, type: 3}
+    - {fileID: 21300000, guid: 9cfc79ae00cbb5943bfac286bdf21bf4, type: 3}
+    targetPositions:
+    - {x: 17, y: -51}
+    - {x: -89, y: -158}
+    - {x: -193, y: -266}
+    laterBlockPositions:
+    - {x: -77, y: 290}
+    - {x: -75, y: 182}
+    - {x: -75, y: 76}
+  - wordNumber: 1
+    answerText: ACT
+    letterImage:
+    - {fileID: 21300000, guid: d1e645efa4678ca4fad65dfb6b06fd2d, type: 3}
+    - {fileID: 21300000, guid: f59053363ce156c468214cc5b9a24a0d, type: 3}
+    - {fileID: 21300000, guid: 9cfc79ae00cbb5943bfac286bdf21bf4, type: 3}
+    targetPositions:
+    - {x: -89, y: -159}
+    - {x: 27, y: -55}
+    - {x: 138, y: 47}
+    laterBlockPositions:
+    - {x: -78, y: 184}
+    - {x: 41, y: 184}
+    - {x: 154, y: 183}
+  - wordNumber: 2
+    answerText: TAC
+    letterImage:
+    - {fileID: 21300000, guid: e10ab611150b1f246a9e0c3250190cf9, type: 3}
+    - {fileID: 21300000, guid: 545edf1f885ca324fa39b381ee06e00a, type: 3}
+    - {fileID: 21300000, guid: 8fdb608effd47394285c91ad17f35e75, type: 3}
+    targetPositions:
+    - {x: 138, y: -161}
+    - {x: 139, y: -167}
+    - {x: 137, y: -174}
+    laterBlockPositions:
+    - {x: 154, y: 183}
+    - {x: 150, y: 72}
+    - {x: 149, y: -37}
+  cell: {fileID: 2952595911992851144, guid: dfb5b24fcaf773f42a1bf18a13e4d0fa, type: 3}
+  word: cat
+  answers: cat|act|tac
+  validWords: cat|act|tac
+  totalAnswerCount: 9
+  levelNumber: 22

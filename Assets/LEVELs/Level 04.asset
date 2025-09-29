@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80d16aed59aefc24ebb7312aedae564a, type: 3}
+  m_Name: Level 04
+  m_EditorClassIdentifier: 
+  answerLetterData:
+  - wordNumber: 2
+    answerText: OF
+    letterImage:
+    - {fileID: 21300000, guid: 6419677aba766784c917f6f572ef010d, type: 3}
+    - {fileID: 21300000, guid: ecb6079f93dd0024cbdd615afad45e7a, type: 3}
+    targetPositions:
+    - {x: -13.4, y: 33.1}
+    - {x: -18.9, y: 34.7}
+    laterBlockPositions:
+    - {x: -103.8, y: 374.2}
+    - {x: -6.7, y: 376.4}
+  - wordNumber: 1
+    answerText: GO
+    letterImage:
+    - {fileID: 21300000, guid: 4aec760fc55fd2047b72c302fa561934, type: 3}
+    - {fileID: 21300000, guid: 6419677aba766784c917f6f572ef010d, type: 3}
+    targetPositions:
+    - {x: -17, y: -171.7}
+    - {x: 83.3, y: -68.1}
+    laterBlockPositions:
+    - {x: -4, y: 170.6}
+    - {x: 95.3, y: 170.7}
+  - wordNumber: 3
+    answerText: FOG
+    letterImage:
+    - {fileID: 21300000, guid: ecb6079f93dd0024cbdd615afad45e7a, type: 3}
+    - {fileID: 21300000, guid: 6419677aba766784c917f6f572ef010d, type: 3}
+    - {fileID: 21300000, guid: 4aec760fc55fd2047b72c302fa561934, type: 3}
+    targetPositions:
+    - {x: -19.4, y: 34}
+    - {x: -17.6, y: 35.2}
+    - {x: -16, y: 35}
+    laterBlockPositions:
+    - {x: -4.8, y: 377.2}
+    - {x: -4, y: 276.5}
+    - {x: -2.7, y: 171.8}
+  cell: {fileID: 2952595911992851144, guid: dfb5b24fcaf773f42a1bf18a13e4d0fa, type: 3}
+  word: ofg
+  answers: of|go|fog|
+  validWords: of|go|fog|
+  totalAnswerCount: 7
+  levelNumber: 4

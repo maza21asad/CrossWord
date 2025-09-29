@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80d16aed59aefc24ebb7312aedae564a, type: 3}
+  m_Name: Level 13
+  m_EditorClassIdentifier: 
+  answerLetterData:
+  - wordNumber: 1
+    answerText: AW
+    letterImage:
+    - {fileID: 21300000, guid: 545edf1f885ca324fa39b381ee06e00a, type: 3}
+    - {fileID: 21300000, guid: dcb2a623882539649a1e4856dac5a748, type: 3}
+    targetPositions:
+    - {x: 118.2, y: -79.9}
+    - {x: 117, y: -81}
+    laterBlockPositions:
+    - {x: -77.4, y: 369.2}
+    - {x: 29.2, y: 366.7}
+  - wordNumber: 2
+    answerText: WAR
+    letterImage:
+    - {fileID: 21300000, guid: dcb2a623882539649a1e4856dac5a748, type: 3}
+    - {fileID: 21300000, guid: 545edf1f885ca324fa39b381ee06e00a, type: 3}
+    - {fileID: 21300000, guid: 69e737ecae4ae2d4595d0e49a2741fcc, type: 3}
+    targetPositions:
+    - {x: 12.9, y: 19.5}
+    - {x: 13.2, y: 22.7}
+    - {x: 17, y: 21}
+    laterBlockPositions:
+    - {x: 28.1, y: 362.8}
+    - {x: 25.7, y: 260.4}
+    - {x: 33, y: 156}
+  - wordNumber: 2
+    answerText: RAW
+    letterImage:
+    - {fileID: 21300000, guid: 15d9831ce61ebae4d954678593df964b, type: 3}
+    - {fileID: 21300000, guid: d1e645efa4678ca4fad65dfb6b06fd2d, type: 3}
+    - {fileID: 21300000, guid: 8cf8125ede7fe6441988d1f23d8e4bc6, type: 3}
+    targetPositions:
+    - {x: -194, y: 23}
+    - {x: -88, y: 128}
+    - {x: 14, y: 228}
+    laterBlockPositions:
+    - {x: -178.7, y: 368.5}
+    - {x: -73.8, y: 368.3}
+    - {x: 29.7, y: 364.6}
+  cell: {fileID: 2952595911992851144, guid: dfb5b24fcaf773f42a1bf18a13e4d0fa, type: 3}
+  word: awr
+  answers: aw|war|raw|
+  validWords: aw|war|raw|
+  totalAnswerCount: 8
+  levelNumber: 2

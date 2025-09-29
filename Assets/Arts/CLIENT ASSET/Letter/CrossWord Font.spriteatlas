@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CrossWord Font
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 1
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: d1e645efa4678ca4fad65dfb6b06fd2d, type: 3}
+    - {fileID: 2800000, guid: 8dcdd30ec35ac834aa87fc5cc41e1abb, type: 3}
+    - {fileID: 2800000, guid: f59053363ce156c468214cc5b9a24a0d, type: 3}
+    - {fileID: 2800000, guid: f595ab6eaa0a6c640a47598de4c039d7, type: 3}
+    - {fileID: 2800000, guid: 0dbfb813bef39824fb042a7fde4c19b3, type: 3}
+    - {fileID: 2800000, guid: ecb6079f93dd0024cbdd615afad45e7a, type: 3}
+    - {fileID: 2800000, guid: 4aec760fc55fd2047b72c302fa561934, type: 3}
+    - {fileID: 2800000, guid: 35e04d493b3b7d248b7338b73a93d3b6, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 0dbfb813bef39824fb042a7fde4c19b3: 21300000
+    - f59053363ce156c468214cc5b9a24a0d: 21300000
+    - 35e04d493b3b7d248b7338b73a93d3b6: 21300000
+    - 8dcdd30ec35ac834aa87fc5cc41e1abb: 21300000
+    - f595ab6eaa0a6c640a47598de4c039d7: 21300000
+    - 4aec760fc55fd2047b72c302fa561934: 21300000
+    - ecb6079f93dd0024cbdd615afad45e7a: 21300000
+    - d1e645efa4678ca4fad65dfb6b06fd2d: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 0dbfb813bef39824fb042a7fde4c19b3, type: 3}
+  - {fileID: 21300000, guid: f59053363ce156c468214cc5b9a24a0d, type: 3}
+  - {fileID: 21300000, guid: 35e04d493b3b7d248b7338b73a93d3b6, type: 3}
+  - {fileID: 21300000, guid: 8dcdd30ec35ac834aa87fc5cc41e1abb, type: 3}
+  - {fileID: 21300000, guid: f595ab6eaa0a6c640a47598de4c039d7, type: 3}
+  - {fileID: 21300000, guid: 4aec760fc55fd2047b72c302fa561934, type: 3}
+  - {fileID: 21300000, guid: ecb6079f93dd0024cbdd615afad45e7a, type: 3}
+  - {fileID: 21300000, guid: d1e645efa4678ca4fad65dfb6b06fd2d, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - E
+  - C
+  - H
+  - B
+  - D
+  - G
+  - F
+  - A
+  m_RenderDataMap: {}
+  m_Tag: CrossWord Font
+  m_IsVariant: 0

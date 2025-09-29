@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80d16aed59aefc24ebb7312aedae564a, type: 3}
+  m_Name: Level 07
+  m_EditorClassIdentifier: 
+  answerLetterData:
+  - wordNumber: 1
+    answerText: ARE
+    letterImage:
+    - {fileID: 21300000, guid: 545edf1f885ca324fa39b381ee06e00a, type: 3}
+    - {fileID: 21300000, guid: 69e737ecae4ae2d4595d0e49a2741fcc, type: 3}
+    - {fileID: 21300000, guid: 8638a2434593dd54ca5cd49085d4d017, type: 3}
+    targetPositions:
+    - {x: 203, y: 16.500034}
+    - {x: 97.8, y: -91.3}
+    - {x: -11, y: -193.3}
+    laterBlockPositions:
+    - {x: 112, y: 358}
+    - {x: 108.2, y: 254.1}
+    - {x: 106, y: 152.1}
+  - wordNumber: 2
+    answerText: EAR
+    letterImage:
+    - {fileID: 21300000, guid: 0dbfb813bef39824fb042a7fde4c19b3, type: 3}
+    - {fileID: 21300000, guid: d1e645efa4678ca4fad65dfb6b06fd2d, type: 3}
+    - {fileID: 21300000, guid: 15d9831ce61ebae4d954678593df964b, type: 3}
+    targetPositions:
+    - {x: -115.29996, y: 14.400009}
+    - {x: -116.30002, y: 13.900009}
+    - {x: -115, y: 13}
+    laterBlockPositions:
+    - {x: -102, y: 356}
+    - {x: -102, y: 253}
+    - {x: -104, y: 151}
+  - wordNumber: 2
+    answerText: ERA
+    letterImage:
+    - {fileID: 21300000, guid: 8638a2434593dd54ca5cd49085d4d017, type: 3}
+    - {fileID: 21300000, guid: 69e737ecae4ae2d4595d0e49a2741fcc, type: 3}
+    - {fileID: 21300000, guid: 545edf1f885ca324fa39b381ee06e00a, type: 3}
+    targetPositions:
+    - {x: -115.29996, y: 14.400009}
+    - {x: -8.5, y: 118.4}
+    - {x: 97.399994, y: 222.4}
+    laterBlockPositions:
+    - {x: -103, y: 362}
+    - {x: 2, y: 355}
+    - {x: 111, y: 354}
+  cell: {fileID: 2952595911992851144, guid: dfb5b24fcaf773f42a1bf18a13e4d0fa, type: 3}
+  word: rea
+  answers: are|ear|era|
+  validWords: are|ear|era|
+  totalAnswerCount: 9
+  levelNumber: 7

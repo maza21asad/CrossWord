@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80d16aed59aefc24ebb7312aedae564a, type: 3}
+  m_Name: Level 34
+  m_EditorClassIdentifier: 
+  answerLetterData:
+  - wordNumber: 1
+    answerText: MAN
+    letterImage:
+    - {fileID: 21300000, guid: 765bffeece9814542b9975ffbc216769, type: 3}
+    - {fileID: 21300000, guid: d1e645efa4678ca4fad65dfb6b06fd2d, type: 3}
+    - {fileID: 21300000, guid: 24f8522446ba8d6458652cd822e563b6, type: 3}
+    targetPositions:
+    - {x: 157, y: -164}
+    - {x: 52, y: -275}
+    - {x: -54, y: -385}
+    laterBlockPositions:
+    - {x: 68, y: 179}
+    - {x: 68, y: 66.89999}
+    - {x: 68, y: -43.100014}
+  - wordNumber: 2
+    answerText: NAME
+    letterImage:
+    - {fileID: 21300000, guid: 24f8522446ba8d6458652cd822e563b6, type: 3}
+    - {fileID: 21300000, guid: d1e645efa4678ca4fad65dfb6b06fd2d, type: 3}
+    - {fileID: 21300000, guid: 765bffeece9814542b9975ffbc216769, type: 3}
+    - {fileID: 21300000, guid: 0dbfb813bef39824fb042a7fde4c19b3, type: 3}
+    targetPositions:
+    - {x: -175, y: -57}
+    - {x: -173.90002, y: -62.999985}
+    - {x: -174.20003, y: -69.59999}
+    - {x: -174.20003, y: -179}
+    laterBlockPositions:
+    - {x: -162, y: 285}
+    - {x: -162, y: 179}
+    - {x: -162, y: 66}
+    - {x: -162, y: -41}
+  - wordNumber: 2
+    answerText: MEAN
+    letterImage:
+    - {fileID: 21300000, guid: 765bffeece9814542b9975ffbc216769, type: 3}
+    - {fileID: 21300000, guid: 0dbfb813bef39824fb042a7fde4c19b3, type: 3}
+    - {fileID: 21300000, guid: d1e645efa4678ca4fad65dfb6b06fd2d, type: 3}
+    - {fileID: 21300000, guid: 24f8522446ba8d6458652cd822e563b6, type: 3}
+    targetPositions:
+    - {x: -175, y: -277.3}
+    - {x: -59.999985, y: -172.7}
+    - {x: 52.8, y: -69.3}
+    - {x: 166, y: -68.8}
+    laterBlockPositions:
+    - {x: -162, y: 66}
+    - {x: -45, y: 66}
+    - {x: 68, y: 66}
+    - {x: 181, y: 66}
+  cell: {fileID: 2952595911992851144, guid: dfb5b24fcaf773f42a1bf18a13e4d0fa, type: 3}
+  word: name
+  answers: man|name|mean
+  validWords: man|name|mean
+  totalAnswerCount: 11
+  levelNumber: 34

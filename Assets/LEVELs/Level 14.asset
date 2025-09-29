@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80d16aed59aefc24ebb7312aedae564a, type: 3}
+  m_Name: Level 14
+  m_EditorClassIdentifier: 
+  answerLetterData:
+  - wordNumber: 1
+    answerText: OWN
+    letterImage:
+    - {fileID: 21300000, guid: c7187dfd689e7904cb5dce1d23dde817, type: 3}
+    - {fileID: 21300000, guid: dcb2a623882539649a1e4856dac5a748, type: 3}
+    - {fileID: 21300000, guid: e0ee7e8d2ab1ac3488bd30e4b00e8e96, type: 3}
+    targetPositions:
+    - {x: 98, y: -111}
+    - {x: 105, y: -117}
+    - {x: 107, y: -117}
+    laterBlockPositions:
+    - {x: 6, y: 232}
+    - {x: 122, y: 232}
+    - {x: 230, y: 232}
+  - wordNumber: 2
+    answerText: NOW
+    letterImage:
+    - {fileID: 21300000, guid: 24f8522446ba8d6458652cd822e563b6, type: 3}
+    - {fileID: 21300000, guid: 6419677aba766784c917f6f572ef010d, type: 3}
+    - {fileID: 21300000, guid: 8cf8125ede7fe6441988d1f23d8e4bc6, type: 3}
+    targetPositions:
+    - {x: -8.1, y: 0.9999981}
+    - {x: -4.9999967, y: -7}
+    - {x: -6.9999986, y: -18}
+    laterBlockPositions:
+    - {x: 7, y: 339}
+    - {x: 7, y: 231}
+    - {x: 3, y: 125}
+  - wordNumber: 2
+    answerText: WON
+    letterImage:
+    - {fileID: 21300000, guid: 8cf8125ede7fe6441988d1f23d8e4bc6, type: 3}
+    - {fileID: 21300000, guid: 6419677aba766784c917f6f572ef010d, type: 3}
+    - {fileID: 21300000, guid: 24f8522446ba8d6458652cd822e563b6, type: 3}
+    targetPositions:
+    - {x: -224, y: -1.0000019}
+    - {x: -115, y: 104}
+    - {x: -7.0000005, y: 207}
+    laterBlockPositions:
+    - {x: -208, y: 342}
+    - {x: -103, y: 341}
+    - {x: 7, y: 340}
+  cell: {fileID: 2952595911992851144, guid: dfb5b24fcaf773f42a1bf18a13e4d0fa, type: 3}
+  word: nwo
+  answers: own|now|won|
+  validWords: own|now|won|
+  totalAnswerCount: 9
+  levelNumber: 1

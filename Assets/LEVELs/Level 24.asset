@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80d16aed59aefc24ebb7312aedae564a, type: 3}
+  m_Name: Level 24
+  m_EditorClassIdentifier: 
+  answerLetterData:
+  - wordNumber: 2
+    answerText: RAT
+    letterImage:
+    - {fileID: 21300000, guid: 15d9831ce61ebae4d954678593df964b, type: 3}
+    - {fileID: 21300000, guid: d1e645efa4678ca4fad65dfb6b06fd2d, type: 3}
+    - {fileID: 21300000, guid: 9cfc79ae00cbb5943bfac286bdf21bf4, type: 3}
+    targetPositions:
+    - {x: -45, y: -92}
+    - {x: -37, y: -90}
+    - {x: -29, y: -91}
+    laterBlockPositions:
+    - {x: -138, y: 251}
+    - {x: -24, y: 253}
+    - {x: 90, y: 252}
+  - wordNumber: 1
+    answerText: TAR
+    letterImage:
+    - {fileID: 21300000, guid: e10ab611150b1f246a9e0c3250190cf9, type: 3}
+    - {fileID: 21300000, guid: 545edf1f885ca324fa39b381ee06e00a, type: 3}
+    - {fileID: 21300000, guid: 69e737ecae4ae2d4595d0e49a2741fcc, type: 3}
+    targetPositions:
+    - {x: 77, y: -92}
+    - {x: 78, y: -97}
+    - {x: 80, y: -103}
+    laterBlockPositions:
+    - {x: 91, y: 251}
+    - {x: 90, y: 142}
+    - {x: 92, y: 33}
+  - wordNumber: 2
+    answerText: AT
+    letterImage:
+    - {fileID: 21300000, guid: 545edf1f885ca324fa39b381ee06e00a, type: 3}
+    - {fileID: 21300000, guid: e10ab611150b1f246a9e0c3250190cf9, type: 3}
+    targetPositions:
+    - {x: 77, y: -201}
+    - {x: 189, y: -94}
+    laterBlockPositions:
+    - {x: 89, y: 142}
+    - {x: 202, y: 142}
+  - wordNumber: 2
+    answerText: ART
+    letterImage:
+    - {fileID: 21300000, guid: d1e645efa4678ca4fad65dfb6b06fd2d, type: 3}
+    - {fileID: 21300000, guid: 15d9831ce61ebae4d954678593df964b, type: 3}
+    - {fileID: 21300000, guid: 9cfc79ae00cbb5943bfac286bdf21bf4, type: 3}
+    targetPositions:
+    - {x: -150, y: -311}
+    - {x: -32, y: -206}
+    - {x: 80, y: -103}
+    laterBlockPositions:
+    - {x: -134, y: 32}
+    - {x: -22, y: 33}
+    - {x: 91, y: 33}
+  cell: {fileID: 2952595911992851144, guid: dfb5b24fcaf773f42a1bf18a13e4d0fa, type: 3}
+  word: art
+  answers: at|art|tar|rat
+  validWords: at|art|tar|rat
+  totalAnswerCount: 11
+  levelNumber: 24
